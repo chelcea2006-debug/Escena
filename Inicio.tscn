@@ -1,0 +1,82 @@
+[gd_scene format=4 uid="uid://codrmbmh5hbdh"]
+
+[ext_resource type="Texture2D" uid="uid://cwopxbvepmjwb" path="res://Escena/Cuarto Cantuña-Sheet.png" id="1_aup5q"]
+[ext_resource type="PackedScene" uid="uid://bby6he4mpx42v" path="res://CANTUÑA.tscn" id="2_g7cfe"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g7cfe"]
+texture = ExtResource("1_aup5q")
+texture_region_size = Vector2i(32, 32)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:0/0 = 0
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-12.648218, 8.543095, -15.144577, 5.991262, -15.421949, -0.55474615, -10.595655, -4.2160726, -5.713888, -4.3270216, -0.27737236, -0.72116995, -0.832119, 6.21316, -3.550377, 8.598569, -3.9386997, 14.589831, -4.619007, 16, -11.694931, 16, -12.426319, 14.423407)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -13.702236, -13.857021, -16, -2.4408875, -16, 0.7625562, -11.813688, 0.7211685, -6.1576853, -0.4992714, -5.214616, -0.61022186, 16, -15.532898, 16, -15.532902, -4.43797, -16, -5.7138863)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+11:0/0 = 0
+12:0/0 = 0
+12:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 13.416904, -16, 13.416904, 14.537621, 13.416904, 16, -16, 16)
+13:0/0 = 0
+13:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-13.365635, -13.955296, -9.238014, -16, 11.10527, -16, 13.267357, -13.857019, 16, -10.122503, 16, 6.093157, 14.053577, 8.648354, 13.660465, 16, -14.3484, 16, -14.151848, 8.943182, -16, 6.7810955, -16, -9.631119)
+14:0/0 = 0
+15:0/0 = 0
+16:0/0 = 0
+17:0/0 = 0
+17:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-14.350054, -2.8425026, 13.341423, -2.7966561, 13.38727, 15.221142, 12.470333, 16, -13.7998905, 16, -14.395899, 14.991907)
+18:0/0 = 0
+18:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -13.146698, 0.20703506, -13.301974, 0.12939644, 16, -16, 16)
+19:0/0 = 0
+19:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -2.1620884, 16, -2.1620884, 16, 16, -16, 16)
+20:0/0 = 0
+21:0/0 = 0
+21:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -6.2810135, -1.3754044, -6.281013, -1.6087646, 16, -16, 16)
+22:0/0 = 0
+22:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+23:0/0 = 0
+23:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+24:0/0 = 0
+24:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+25:0/0 = 0
+26:0/0 = 0
+27:0/0 = 0
+28:0/0 = 0
+29:0/0 = 0
+30:0/0 = 0
+31:0/0 = 0
+32:0/0 = 0
+33:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_31whb"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_g7cfe")
+
+[node name="Node2D" type="Node2D" unique_id=1145410521]
+
+[node name="Paredes Suelo" type="TileMapLayer" parent="." unique_id=568984021]
+tile_map_data = PackedByteArray("AAABAAAAAAABAAAAAAABAAEAAAAHAAAAAAABAAIAAAAHAAAAAAABAAMAAAAHAAAAAAABAAQAAAAHAAAAAAABAAUAAAAWAAAAAAACAAAAAAACAAAAAAACAAEAAAAIAAAAAAACAAIAAAAPAAAAAAACAAMAAAAPAAAAAAACAAQAAAAPAAAAAAACAAUAAAAXAAAAAAADAAAAAAACAAAAAAADAAEAAAAIAAAAAAADAAIAAAAPAAAAAAADAAMAAAAPAAAAAAADAAQAAAAPAAAAAAADAAUAAAAXAAAAAAAEAAAAAAACAAAAAAAEAAEAAAAIAAAAAAAEAAIAAAAPAAAAAAAEAAMAAAAPAAAAAAAEAAQAAAAPAAAAAAAEAAUAAAAXAAAAAAAFAAAAAAACAAAAAAAFAAEAAAAIAAAAAAAFAAIAAAAPAAAAAAAFAAMAAAAPAAAAAAAFAAQAAAAPAAAAAAAFAAUAAAAXAAAAAAAGAAAAAAACAAAAAAAGAAEAAAAIAAAAAAAGAAIAAAAPAAAAAAAGAAMAAAAPAAAAAAAGAAQAAAAPAAAAAAAGAAUAAAAXAAAAAAAHAAAAAAACAAAAAAAHAAEAAAAIAAAAAAAHAAIAAAAPAAAAAAAHAAMAAAAPAAAAAAAHAAQAAAAPAAAAAAAHAAUAAAAXAAAAAAAIAAAAAAADAAAAAAAIAAEAAAAKAAAAAAAIAAIAAAAKAAAAAAAIAAMAAAAKAAAAAAAIAAQAAAAKAAAAAAAIAAUAAAAYAAAAAAA=")
+tile_set = SubResource("TileSet_31whb")
+rendering_quadrant_size = 32
+
+[node name="Muebles" type="TileMapLayer" parent="." unique_id=1089142607]
+tile_map_data = PackedByteArray("AAAFAAEAAAAEAAAAAAAEAAIAAAAZAAAAAAADAAEAAAAFAAAAAAACAAIAAAAMAAAAAAACAAQAAAANAAAAAAACAAMAAAAVAAAAAAAFAAMAAAARAAAAAAAGAAMAAAATAAAAAAAHAAMAAAASAAAAAAAGAAIAAAAOAAAAAAAHAAEAAAAGAAAAAAA=")
+tile_set = SubResource("TileSet_31whb")
+rendering_quadrant_size = 32
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2023108725]
+offset = Vector2(165, 105)
+
+[node name="Cantuña" parent="." unique_id=1054103137 instance=ExtResource("2_g7cfe")]
+position = Vector2(131, 94)
